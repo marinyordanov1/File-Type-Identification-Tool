@@ -1,0 +1,4 @@
+path,filename,extension,detected_type,detected_key,status,suspicious,confidence,notes,error
+samples/suspicious/fake_binary.pdf,fake_binary.pdf,.pdf,ELF binary,elf_executable,mismatch,True,1.0,"ELF header | Extension suggests pdf, but the header indicates elf_executable.",
+samples/suspicious/fake_image.jpg,fake_image.jpg,.jpg,Windows PE executable,pe_executable,mismatch,True,1.0,"DOS MZ header used by PE files | Extension suggests jpeg, but the header indicates pe_executable.",
+samples/suspicious/invoice.pdf.exe,invoice.pdf.exe,.exe,Windows PE executable,pe_executable,match,True,1.0,DOS MZ header used by PE files | Multiple extensions present: .pdf .exe | Earlier extension segments do not align with the detected file type.,

@@ -1,0 +1,60 @@
+{
+  "scanned_path": "samples/suspicious",
+  "generated_at": "2026-04-01T12:36:44.605167+00:00",
+  "summary": {
+    "total": 3,
+    "matches": 1,
+    "mismatches": 2,
+    "unknown": 0,
+    "errors": 0,
+    "suspicious": 3
+  },
+  "results": [
+    {
+      "path": "samples/suspicious/fake_binary.pdf",
+      "filename": "fake_binary.pdf",
+      "extension": ".pdf",
+      "detected_type": "ELF binary",
+      "detected_key": "elf_executable",
+      "status": "mismatch",
+      "suspicious": true,
+      "confidence": 1.0,
+      "notes": [
+        "ELF header",
+        "Extension suggests pdf, but the header indicates elf_executable."
+      ],
+      "error": null
+    },
+    {
+      "path": "samples/suspicious/fake_image.jpg",
+      "filename": "fake_image.jpg",
+      "extension": ".jpg",
+      "detected_type": "Windows PE executable",
+      "detected_key": "pe_executable",
+      "status": "mismatch",
+      "suspicious": true,
+      "confidence": 1.0,
+      "notes": [
+        "DOS MZ header used by PE files",
+        "Extension suggests jpeg, but the header indicates pe_executable."
+      ],
+      "error": null
+    },
+    {
+      "path": "samples/suspicious/invoice.pdf.exe",
+      "filename": "invoice.pdf.exe",
+      "extension": ".exe",
+      "detected_type": "Windows PE executable",
+      "detected_key": "pe_executable",
+      "status": "match",
+      "suspicious": true,
+      "confidence": 1.0,
+      "notes": [
+        "DOS MZ header used by PE files",
+        "Multiple extensions present: .pdf .exe",
+        "Earlier extension segments do not align with the detected file type."
+      ],
+      "error": null
+    }
+  ]
+}

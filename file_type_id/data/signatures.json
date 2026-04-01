@@ -1,0 +1,106 @@
+[
+  {
+    "key": "pdf",
+    "label": "PDF document",
+    "extensions": [".pdf"],
+    "magic": "25504446",
+    "offset": 0,
+    "description": "PDF header"
+  },
+  {
+    "key": "png",
+    "label": "PNG image",
+    "extensions": [".png"],
+    "magic": "89504E470D0A1A0A",
+    "offset": 0,
+    "description": "PNG signature"
+  },
+  {
+    "key": "jpeg",
+    "label": "JPEG image",
+    "extensions": [".jpg", ".jpeg"],
+    "magic": "FFD8FFDB",
+    "offset": 0,
+    "description": "JPEG raw header"
+  },
+  {
+    "key": "jpeg",
+    "label": "JPEG image",
+    "extensions": [".jpg", ".jpeg"],
+    "magic": "FFD8FFE0",
+    "offset": 0,
+    "description": "JPEG JFIF header"
+  },
+  {
+    "key": "jpeg",
+    "label": "JPEG image",
+    "extensions": [".jpg", ".jpeg"],
+    "magic": "FFD8FFE1",
+    "offset": 0,
+    "description": "JPEG Exif header"
+  },
+  {
+    "key": "gif",
+    "label": "GIF image",
+    "extensions": [".gif"],
+    "magic": "474946383761",
+    "offset": 0,
+    "description": "GIF87a header"
+  },
+  {
+    "key": "gif",
+    "label": "GIF image",
+    "extensions": [".gif"],
+    "magic": "474946383961",
+    "offset": 0,
+    "description": "GIF89a header"
+  },
+  {
+    "key": "zip",
+    "label": "ZIP archive",
+    "extensions": [".zip"],
+    "magic": "504B0304",
+    "offset": 0,
+    "description": "ZIP local file header"
+  },
+  {
+    "key": "zip",
+    "label": "ZIP archive",
+    "extensions": [".zip"],
+    "magic": "504B0506",
+    "offset": 0,
+    "description": "ZIP empty archive"
+  },
+  {
+    "key": "zip",
+    "label": "ZIP archive",
+    "extensions": [".zip"],
+    "magic": "504B0708",
+    "offset": 0,
+    "description": "ZIP spanned archive"
+  },
+  {
+    "key": "pe_executable",
+    "label": "Windows PE executable",
+    "extensions": [".exe"],
+    "magic": "4D5A",
+    "offset": 0,
+    "description": "DOS MZ header used by PE files"
+  },
+  {
+    "key": "elf_executable",
+    "label": "ELF binary",
+    "extensions": [".elf"],
+    "magic": "7F454C46",
+    "offset": 0,
+    "description": "ELF header"
+  },
+  {
+    "key": "ole_compound",
+    "label": "OLE compound document",
+    "extensions": [".doc", ".xls", ".ppt"],
+    "magic": "D0CF11E0A1B11AE1",
+    "offset": 0,
+    "description": "OLE compound file header used by legacy Office formats"
+  }
+]
